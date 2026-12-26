@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-askpull",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node that collects answers and citations from Doubao, DeepSeek, ChatGPT, Gemini and other AI platforms",
 	"license": "MIT",
 	"homepage": "https://askpull.app/en",
