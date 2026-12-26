@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-askpull.askPull",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://askpull.app/en/docs/authentication" }],
+		"primaryDocumentation": [{ "url": "https://github.com/askpull/n8n-nodes-askpull#readme" }]
+	}
+}

@@ -1,0 +1,61 @@
+{
+	"name": "n8n-nodes-askpull",
+	"version": "0.1.0",
+	"description": "n8n node that collects answers and citations from Doubao, DeepSeek, ChatGPT, Gemini and other AI platforms",
+	"license": "MIT",
+	"homepage": "https://askpull.app/en",
+	"keywords": [
+		"n8n-community-node-package",
+		"doubao",
+		"deepseek",
+		"chatgpt",
+		"ai-search",
+		"geo",
+		"citations",
+		"brand-monitoring"
+	],
+	"author": {
+		"name": "AskPull",
+		"email": "support@askpull.app"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/askpull/n8n-nodes-askpull.git"
+	},
+	"bugs": {
+		"url": "https://github.com/askpull/n8n-nodes-askpull/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"test": "n8n-node build && node --test test/*.test.js",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/AskPullApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/AskPull/AskPull.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.7.4",
+		"eslint": "9.39.4",
+		"n8n-workflow": "3.7.3",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
