@@ -175,9 +175,9 @@ export class AskPull implements INodeType {
 						name: 'region',
 						type: 'string',
 						default: '',
-						placeholder: 'e.g. 北京 or TX',
+						placeholder: 'e.g. TX',
 						description:
-							'A province of China by its Chinese name, a US state code or a city. Every selected platform must support it.',
+							'A US state code, a city or a province of China, written as in the <a href="https://askpull.app/en/docs/regions">list of regions</a>. Every selected platform must support it.',
 					},
 					{
 						displayName: 'Screenshot',
